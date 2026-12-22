@@ -13,6 +13,20 @@
     
 }
 
+.buttonAndImage {
+    padding-bottom: 0px;
+    font-family: mainFont;
+    font-size: 27px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    align-content: center;
+    row-gap :0px;
+    column-gap: 100px;
+    background-color: #FFF0DD;
+}
+
 input {
     width: 10rem;
     background-color: #c3f0c6;
@@ -39,8 +53,8 @@ input {
 
 .padded{
     padding: 5px;
-    margin-top: 4px;
-    margin-left: 4px;
+    margin-top: -60px;
+    margin-left: 150px;
     margin-right : 4px;
     margin-bottom : 4px;
 }
@@ -178,6 +192,9 @@ select>option {
 
 
 .album .boldText { font-size: 11pt; font-weight: bold; font-family: mainFont;}
+
+.album .bolderText { font-size: 11pt; font-weight: bold; font-family: mainFont; color:#B02E18}
+
 .album .albumCover {width : 100px; height: 100;}
 
 /*SLIDER STUFF*/
