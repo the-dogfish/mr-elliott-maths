@@ -197,6 +197,18 @@ select>option {
 
 .album .albumCover {width : 100px; height: 100;}
 
+.album .star {width : 40px; height: 40px;     
+    margin-top: 0px;
+    margin-left: 110px;
+    margin-right : 0px;
+    margin-bottom : 0px;}
+
+    .album .star2 {width : 60px; height: 60px;     
+    margin-top: -20px;
+    margin-left: 80px;
+    margin-right : 0px;
+    margin-bottom : 0px;}
+
 /*SLIDER STUFF*/
 .direction_button{
     min-height : 30px;
