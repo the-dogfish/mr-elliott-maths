@@ -129,7 +129,7 @@ select>option {
             font-size: 17pt;
     font-weight: bold;
     font-family: mainFont;
-    background-color: #FFF0DD;
+    background-color: #fff0dd;
     display : flex;
     justify-content: space-evenly;
     flex-wrap: wrap;
