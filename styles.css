@@ -1,6 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&family=Fira+Code:wght@300..700&family=IM+Fell+DW+Pica:ital@0;1&family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap');
-
-
+@font-face {
+    font-family: mainFont;
+    src: url(./fonts/Mochibop-Demo.ttf);
+}
 body{
     min-height: 675px;
     display: flex;
@@ -37,8 +38,64 @@ button{
     background: none;
 }
 
+.colourYellow{
+    font-size: 40pt;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-family: mainFont;
+    color: #DD9C04;
+}
+
+.bigHolder{
+    min-height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    align-content: center;
+    row-gap :0px;
+    column-gap: 40px;
+    background-color: #FFF0DD;
+}
+
+.fullTitle{
+            display : flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: center;
+    white-space:pre;
+}
+
+.colourBlue{
+    font-size: 40pt;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-family: mainFont;
+    color: #2877BA;
+}
+
+.colourRed{
+    font-size: 40pt;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-family: mainFont;
+    color: #B02E18;
+}
+
+.colourGreen{
+    font-size: 40pt;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-family: mainFont;
+    color: #079C04;
+}
+
 .vinyl{
-    padding: 0px;
+    padding: 50px;
 }
 
 .vinyl_record{
@@ -57,7 +114,7 @@ button{
     height : 220px;
     top: -10px;
     left: -10px;
-    
+
 
 }
 

@@ -100,7 +100,7 @@ var albumsById = {
 "00091":{"Name": "Jethwa Maths","Description": "Jethwa maths has plenty of worksheets, starters and practice papers for Maths and A-level Further Maths. There's also a page on calculator tutorials which seems useful.","Image": "jethwamaths.png","Account": "No","Link": "https://www.jethwamaths.com/","GoodFor": "Good for A Level resources, and calculator tutorials","Favourite": "0","Cost": "Free","Qualifications": "A Level Maths, A Level Further Maths"},
 "00092":{"Name": "AIME","Description": "The Association for Mathematics in Education website has plenty of resources spanning from early years up to post-16 education. They have some really good resources on applications of mathematics. There are also plenty of articles and other publications available.","Image": "aime.png","Account": "No","Link": "https://amie.org.uk/","GoodFor": "Good for unique resources, and maths teaching articles","Favourite": "0","Cost": "Free","Qualifications": "Primary, GCSE Maths, A Level Maths, Supercurricular"},
 "00093":{"Name": "Go Teach Maths","Description": "Go Teach Maths has thousands of resources for Primary and GCSE including worksheets, powerpoints, and activities. A subscription is required.","Image": "goteachmaths.png","Account": "Yes","Link": "https://www.goteachmaths.co.uk/","GoodFor": "","Favourite": "0","Cost": "Paid","Qualifications": "GCSE Maths"},
-"00094":{"Name": "Save My Exams","Description": "Save My Exams has really great free summary notes, exercises and flashcards for GCSE Maths, Further Maths and Statistics and A Level Maths and Further Maths. It can often be difficult to find high quality notes on GCSE Statistics but Save My Exams pretty much always has something useable and easy to follow. ","Image": "mrcowardmaths.png","Account": "No","Link": "https://www.savemyexams.com/gcse","GoodFor": "The best place for GCSE Statistics notes ","Favourite": "0","Cost": "Free With Paid Add-on","Qualifications": "GCSE Maths, GCSE Further Maths, GCSE Stats, A Level Maths, A Level Further Maths"},
+"00094":{"Name": "Save My Exams","Description": "Save My Exams has really great free summary notes, exercises and flashcards for GCSE Maths, Further Maths and Statistics and A Level Maths and Further Maths. It can often be difficult to find high quality notes on GCSE Statistics but Save My Exams pretty much always has something useable and easy to follow. ","Image": "savemyexams.png","Account": "No","Link": "https://www.savemyexams.com/gcse","GoodFor": "The best place for GCSE Statistics notes ","Favourite": "1","Cost": "Free With Paid Add-on","Qualifications": "GCSE Maths, GCSE Further Maths, GCSE Stats, A Level Maths, A Level Further Maths"},
 "00095":{"Name": "Maths Quizzes Padlet","Description": "This padlet contains loads of Microsoft Forms maths quizzes made by a range of teachers.","Image": "padlet.png","Account": "No","Link": "https://padlet.com/timdolan/shared-maths-quizzes-hzqfdbobyxxvsu1i","GoodFor": "Plenty of online quizzes in one place!","Favourite": "0","Cost": "Free","Qualifications": "GCSE Maths"},
 "00096":{"Name": "Question Generator","Description": "This site has a nice question generator on a few different GCSE Maths topics, and a few other mathsy tools. My favourites are the histogram plotter and the fractal generator.","Image": "questiongenerator.png","Account": "No","Link": "https://www.questiongenerator.co.uk","GoodFor": "Good for plotting histograms.","Favourite": "0","Cost": "Free","Qualifications": "GCSE Maths, Supercurricular"},
 "00097":{"Name": "Sine of the Times","Description": "Sine of the Times features interactive geometry, number, and algebra activities primarily for US grades K–8 (roughly equivalent to UK Key Stages 1–3). There are plenty of fun little games.","Image": "sign of the times.png","Account": "No","Link": "https://www.sineofthetimes.org/","GoodFor": "Good for introducing mathematical concepts to younger groups.","Favourite": "0","Cost": "Free","Qualifications": "Primary"},
@@ -354,6 +354,7 @@ function displayDropdown(){
       listOfOptions.push("GCSE Stats");
       listOfOptions.push("A Level Maths");
       listOfOptions.push("A Level Further");
+      listOfOptions.push("Core Maths");
       listOfOptions.push("Supercurricular");
     }
 
@@ -389,6 +390,9 @@ function displayDropdown(){
                 counter++;
               }
               else if (listOfOptions[i] == "GCSE Stats" && Data[j].Qualifications.includes("GCSE Stats")){
+                counter++;
+              }
+                else if (listOfOptions[i] == "Core Maths" && Data[j].Qualifications.includes("Core Maths")){
                 counter++;
               }
               else if (listOfOptions[i] == "A Level Maths" && Data[j].Qualifications.includes("A Level Maths")){
