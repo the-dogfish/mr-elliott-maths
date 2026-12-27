@@ -1,0 +1,1 @@
+I have created this site to catalogue the various websites I have found for creating maths teaching resources. Feel free to share this, use the code to make a site of your own (it isn't very well written as I'm new to HTML and Javascript - sorry!), or suggest more sites to be added.
